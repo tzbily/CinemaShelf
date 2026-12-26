@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New MovieReview{% endblock %}
+
+{% block body %}
+    <div class="form-page">
+        <h1>Create new MovieReview</h1>
+
+        {{ include('movie_review/_form.html.twig') }}
+
+        <a href="{{ path('app_movie_review_index') }}">back to list</a>
+    <div>
+{% endblock %}

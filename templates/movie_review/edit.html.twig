@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit MovieReview{% endblock %}
+
+{% block body %}
+    <h1>Edit MovieReview</h1>
+
+    {{ include('movie_review/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <a href="{{ path('app_movie_review_index') }}">back to list</a>
+
+    {{ include('movie_review/_delete_form.html.twig') }}
+{% endblock %}
